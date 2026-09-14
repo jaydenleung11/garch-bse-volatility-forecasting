@@ -1,0 +1,9 @@
+index,model,warning_episodes
+SPX,garch_normal,43
+SPX,garch_t,43
+SPX,egarch_normal,44
+SPX,egarch_t,46
+NIFTY,garch_normal,46
+NIFTY,garch_t,46
+NIFTY,egarch_normal,49
+NIFTY,egarch_t,51

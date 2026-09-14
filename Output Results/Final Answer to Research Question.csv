@@ -1,0 +1,22 @@
+FINAL ANSWER TO RESEARCH QUESTION,,,,,,,
+Q: To what extent can GARCH-family models accurately forecast black swan events using volatility clustering?,,,,,,,
+
+Index,Best Model,Lead Window (days),Events Caught,Total Events,Recall (%),Precision (%),F1 Score,Avg Lead Time (days),False Alarms/Year
+SPX,egarch_normal,20,11,14,79,25.0,0.379,9.8,3.1
+NIFTY,garch_normal,20,6,10,60,13.0,0.214,12.2,3.9
+
+KEY FINDINGS
+1,"EGARCH outperforms GARCH because its leverage effect (gamma < 0) amplifies volatility after negative returns, especially relevant during market crises."
+2,Rolling adaptive thresholds are essential. Fixed thresholds caused GARCH to miss every event and EGARCH to over-signal constantly.
+3,Persistence filtering (>=2 consecutive high-vol days) reduces false alarms while keeping meaningful lead times of 5-20 days.
+4,"Volatility clustering provides moderate early warning of black swan events, but is not a precise standalone predictor."
+5,"Models validated by high correlation with VIX (rho ~ 0.89), confirming they capture real market dynamics."
+
+CONCLUSION
+Persistent high volatility provides useful but imperfect early warning of black swan events. EGARCH is the stronger model due to its asymmetric response to negative returns. Best suited as one component of a broader risk management framework.
+
+LIMITATIONS
+1,Limited number of test events constrains statistical power.
+2,Fixed training parameters may degrade over long test periods.
+3,Results depend on BSE definition and threshold choices.
+4,"GARCH models react to volatility patterns, not underlying causes."

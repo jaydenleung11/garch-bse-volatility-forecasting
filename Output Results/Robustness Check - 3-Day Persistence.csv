@@ -1,0 +1,14 @@
+=== Robustness Check: 3-day persistence ===
+
+index,model,lead_window,persist,episodes,caught,precision,recall,f1,avg_lead,fa_per_year
+NIFTY,garch_normal,20,3,37,6,0.162,0.6,0.255,11.5,3.1
+SPX,egarch_normal,15,3,39,9,0.231,0.643,0.34,8.2,2.8
+
+"=== Comparison: Fixed Training Threshold (95th pctile) ===
+(This shows why rolling thresholds are better)"
+
+index,model,lead_window,episodes,caught,precision,recall,f1,avg_lead,fa_per_year
+SPX,egarch_normal,10,36,6,0.167,0.429,0.24,5.8,2.8
+
+Fixed thresholds produce worse results because they do not adapt to model-level differences.
+

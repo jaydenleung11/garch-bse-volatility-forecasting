@@ -1,0 +1,13 @@
+Statistic,SPX,NIFTY
+Mean (%),0.0243,0.0531
+Std Dev (%),1.2231,1.7329
+Skewness,-0.3395,-0.0280
+Kurtosis,10.4639,380.5212
+Min (%),,
+Max (%),,
+ADF Stat,-19.53,-23.89
+ADF p-value,0.00,0.00
+ARCH LM Stat,1786.4,2685.0
+ARCH LM p-value,0.00,0.00
+Observations,6603,6440
+Date Range,1999-06-02 to 2025-08-29,1999-06-08 to 2025-04-25

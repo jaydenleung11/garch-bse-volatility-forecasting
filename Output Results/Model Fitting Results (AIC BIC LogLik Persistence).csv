@@ -1,0 +1,9 @@
+Index,Model,AIC,BIC,LogLik,Persistence,Asymmetry (gamma)
+NIFTY,egarch_t,13066.0,13103.6,-6527.0,,-0.0811
+NIFTY,garch_t,13097.9,13129.2,-6543.9,0.985,
+NIFTY,egarch_normal,13234.6,13265.9,-6612.3,,-0.0715
+NIFTY,garch_normal,13271.2,13296.3,-6631.6,0.987,
+SPX,egarch_t,11012.7,11050.4,-5500.4,,-0.1484
+SPX,egarch_normal,11107.2,11138.6,-5548.6,,-0.14
+SPX,garch_t,11179.1,11210.5,-5584.6,0.9944,
+SPX,garch_normal,11288.6,11313.7,-5640.3,0.9887,

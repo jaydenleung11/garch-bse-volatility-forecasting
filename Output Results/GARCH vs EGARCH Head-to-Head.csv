@@ -1,0 +1,18 @@
+"=== GARCH vs EGARCH Head-to-Head ===
+
+SPX:"
+
+model,lead_window,episodes,caught,precision,recall,f1,avg_lead,fa_per_year
+garch_normal,15,43,9,0.209,0.643,0.316,6.3,3.2
+egarch_normal,20,44,11,0.25,0.786,0.379,9.8,3.1
+
+"→ EGARCH has higher F1 (0.379 vs 0.316)
+
+NIFTY:"
+
+model,lead_window,episodes,caught,precision,recall,f1,avg_lead,fa_per_year
+garch_normal,20,46,6,0.13,0.6,0.214,12.2,3.9
+egarch_normal,10,49,6,0.122,0.6,0.203,4.7,4.2
+
+→ GARCH has higher F1 (0.214 vs 0.203)
+

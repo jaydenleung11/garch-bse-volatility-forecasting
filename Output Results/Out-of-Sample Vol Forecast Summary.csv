@@ -1,0 +1,9 @@
+index,model,mean_daily_vol_pct,max_daily_vol_pct
+SPX,garch_normal,1.001,6.175
+SPX,garch_t,1.006,6.198
+SPX,egarch_normal,2.344,7.607
+SPX,egarch_t,2.497,8.014
+NIFTY,garch_normal,1.19,28.343
+NIFTY,garch_t,1.191,27.5
+NIFTY,egarch_normal,3.445,40.547
+NIFTY,egarch_t,3.322,41.264

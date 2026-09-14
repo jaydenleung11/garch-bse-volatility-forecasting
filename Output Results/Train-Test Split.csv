@@ -1,0 +1,5 @@
+index,split,start_date,end_date,observations,bse_events
+SPX,Train,1999-06-02,2014-12-31,3922,23
+SPX,Test,2015-01-02,2025-08-29,2681,14
+NIFTY,Train,1999-06-08,2014-12-31,3886,43
+NIFTY,Test,2015-01-01,2025-04-25,2554,10

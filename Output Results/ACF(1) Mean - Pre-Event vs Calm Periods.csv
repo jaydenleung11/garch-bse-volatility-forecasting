@@ -1,0 +1,5 @@
+index,period,acf1_mean,n,difference,conclusion
+S&P 500,Pre-event,-0.0027,737,,
+S&P 500,Calm,-0.0025,4669,-0.0002,No clear difference in clustering before vs calm periods
+NIFTY 500,Pre-event,0.075,1060,,
+NIFTY 500,Calm,0.0551,3560,0.0198,Volatility clustering STRONGER before events (supports hypothesis)
